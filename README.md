@@ -1,0 +1,19 @@
+# Campus Task Manager
+
+Campus Task Manager는 대학생의 과제, 시험, 팀 프로젝트 일정을 관리하기 위한 콘솔 기반 프로그램이다.
+
+## Features
+- Add a new task
+- View task list
+- Mark task as completed
+- Save and load tasks from file
+
+## Project Structure
+- src/: source files
+- include/: header files
+- docs/: design and user guide documents
+- data/: sample task data
+- tests/: test plan documents
+
+## Build
+Use the Makefile to build the project.
