@@ -17,3 +17,6 @@ Campus Task Manager는 대학생의 과제, 시험, 팀 프로젝트 일정을 �
 
 ## Build
 Use the Makefile to build the project.
+
+## Purpose
+This project was created to practice Git workflows including branching, commit history management, merging, and remote repository synchronization.
