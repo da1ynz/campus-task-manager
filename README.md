@@ -1,7 +1,5 @@
 # Campus Task Manager
-
-Campus Task Manager는 대학생의 과제 마감일과 학습 일정을 효율적으로 정리하기 위한 콘솔 기반 프로그램이다.
-
+Campus Task Manager는 대학생의 과제 마감일, 학업 일정, 팀 프로젝트 업무를 체계적으로 관리하기 위한 콘솔 기반 프로그램이다.
 ## Features
 - Add a new task
 - View task list
